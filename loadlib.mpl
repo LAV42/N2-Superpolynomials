@@ -32,7 +32,13 @@ read "./lib/operators.mpl";
 read "./lib/basis.mpl";
 read "./lib/CMS.mpl";
 read "./lib/visual.mpl";
-read "./lib/sBern_1.mpl";
-read "./lib/bernsteinLAV.mpl";
+
+# Optional experimental Bernstein-operator modules (not bundled in the public repo):
+if FileTools:-Exists("./lib/sBern_1.mpl") then
+    read "./lib/sBern_1.mpl";
+end if;
+if FileTools:-Exists("./lib/bernsteinLAV.mpl") then
+    read "./lib/bernsteinLAV.mpl";
+end if;
 ####################################################################################################
 #interface(screenwidth=100);
